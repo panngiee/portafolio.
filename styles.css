@@ -1,0 +1,157 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  background-color: #f1ecfd;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #222;
+}
+
+/* HEADER (MORADO ORIGINAL) */
+header {
+  background-color: #260059;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-bottom: 40px;
+}
+
+/* MENÚ (VISIBLE SOBRE FONDO OSCURO) */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+}
+
+nav a:hover {
+  border-bottom: 2px solid white;
+  color: #dcd6f7;
+}
+
+/* CONTENIDO */
+main {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+}
+
+/* SECCIONES */
+section {
+  margin-bottom: 40px;
+}
+
+/* IMÁGENES */
+img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.perfil {
+  width: 180px;
+  border-radius: 10px;
+}
+
+/* SOBRE MI */
+.sobre-mi-contenido {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+/* LINKS GENERALES */
+a {
+  color: #484b6e;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* FORMULARIOS */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+/* BOTONES */
+button {
+  background: #260059;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #3a0a80;
+}
+
+/* CONTACTO */
+.contacto-contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.foto-contacto img {
+  width: 150px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* FOOTER */
+footer {
+  background-color: #260059;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* BOTÓN VOLVER BONITO */
+footer a {
+  color: white;
+  background-color: #3a0a80;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+footer a:hover {
+  background-color: #5a1bb3;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+  nav {
+    flex-direction: column;
+  }
+
+  .sobre-mi-contenido {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+}

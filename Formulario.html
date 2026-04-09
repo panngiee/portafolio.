@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario | Angie Orjuela</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Formulario de Contacto</h1>
+    <hr>
+  </header>
+
+  <main>
+    <section>
+      <h2>Contacto (Contact)</h2>
+      <p>Si deseas comunicarte con Angie Orjuela, completa el siguiente formulario.</p>
+
+      <form>
+
+        <div>
+          <label for="nombre">Nombre (Name)</label><br>
+          <input id="nombre" type="text" required placeholder="Ej: Angie Orjuela">
+        </div>
+
+        <br>
+
+        <div>
+          <label for="correo">Correo electrónico (Email)</label><br>
+          <input id="correo" type="email" required placeholder="angie@email.com">
+        </div>
+
+        <br>
+
+        <div>
+          <label for="telefono">Teléfono (Phone)</label><br>
+          <input id="telefono" type="tel" placeholder="+57 300 000 0000">
+        </div>
+
+        <br>
+
+        <div>
+          <label for="motivo">Motivo del contacto (Reason)</label><br>
+          <select id="motivo" required>
+            <option value="">Selecciona una opción</option>
+            <option value="cotizacion">Cotización de proyecto</option>
+            <option value="colaboracion">Colaboración</option>
+            <option value="empleo">Oportunidad laboral</option>
+          </select>
+        </div>
+
+        <br>
+
+        <div>
+          <label for="mensaje">Mensaje (Message)</label><br>
+          <textarea id="mensaje" required minlength="20" maxlength="300"
+          placeholder="Escribe tu mensaje (mínimo 20 caracteres)"></textarea>
+        </div>
+
+        <br>
+
+        <div>
+          <input id="acepto" type="checkbox" required>
+          <label for="acepto">Acepto el tratamiento de datos (I agree)</label>
+        </div>
+
+        <br>
+
+        <button type="submit">Enviar mensaje (Submit)</button>
+
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <hr>
+    <p><a href="index.html">Volver al inicio</a></p>
+  </footer>
+
+</body>
+</html>
